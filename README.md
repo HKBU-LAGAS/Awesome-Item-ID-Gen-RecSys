@@ -59,6 +59,7 @@
       - [Pruned Search (PS)](#pruned-search-ps)
       - [Parallel Decoding (PD)](#parallel-decoding-pd)
       - [General Optimizations (GO)](#general-optimizations-go)
+  - [🔋 Evolution of Item IDs](#-evolution-of-item-ids)
   - [🗂️ Benchmarks and Datasets](#️-benchmarks-and-datasets)
 ## 📑 Paper List
 
@@ -302,6 +303,12 @@ Multimodal Semantic Discretization in CTR Prediction** arXiv 2026 [[paper](https
 * (PROMISE) **PROMISE: Process Reward Models Unlock Test-Time Scaling Laws in Generative Recommendations.** arXiv 2026. [[paper](https://arxiv.org/abs/2601.04674)]
 * (ULTRA-HSTU) **Bending the Scaling Law Curve in Large-Scale Recommendation Systems** arXiv 2026. [[paper](https://arxiv.org/abs/2602.16986)]
 * (GEMs) **GEMs：Breaking the Long-Sequence Barrier in Generative Recommendation with a Multi-Stream Decoder** arXiv 2026 [[paper](https://arxiv.org/abs/2602.13631)]
+
+### 🔋 Evolution of Item IDs
+* (Reformer) **Incremental Learning for LLM-based Tokenization and Recommendation** CIKM 2025. [[paper](https://dl.acm.org/doi/10.1145/3746252.3761385)][[code](https://github.com/shh9249/Reformer)] ![GitHub Repo stars](https://img.shields.io/github/stars/shh9249/Reformer)
+* (DACT) **Drift-Aware Incremental Token Adaptation with Collaborative Semantics for Generative Recommendation** SIGIR 2026. [[paper](https://arxiv.org/abs/2603.29705)] [[code](https://github.com/HomesAmaranta/DACT)] ![GitHub Repo stars](https://img.shields.io/github/stars/HomesAmaranta/DACT)
+* (SCOPE) **Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation** KDD 2027. [[paper](https://arxiv.org/abs/2612.01572)] [[code](https://github.com/Jinfeng-Xu/SCOPE)] ![GitHub Repo stars](https://img.shields.io/github/stars/Jinfeng-Xu/SCOPE)
+
 ### 🗂️ Benchmarks and Datasets
 * (GRID) **Generative Recommendation with Semantic IDs: A Practitioner’s Handbook** CIKM 2025. [[paper](https://arxiv.org/abs/2507.22224)] [[code](https://github.com/snap-research/GRID)] ![GitHub Repo stars](https://img.shields.io/github/stars/snap-research/GRID)
 * (FORGE) **FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets** arXiv 2025 [[paper](https://arxiv.org/abs/2509.20904)] [[code](https://github.com/selous123/al_sid)] ![GitHub Repo stars](https://img.shields.io/github/stars/selous123/al_sid)
